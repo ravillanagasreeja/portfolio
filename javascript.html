@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HTML & CSS projects</title>
+        <style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', Arial, sans-serif;
+        background: linear-gradient(to right,#edaa36, #a6c1ee);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    ul {
+        list-style: none;
+        padding: 30px 40px;
+        background-color: #ffffffcc;
+        backdrop-filter: blur(8px);
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        width: 300px;
+        text-align: center;
+    }
+
+    ul::before {
+        content: "My Projects ";
+        display: block;
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: #6a5acd;
+    }
+
+    li {
+        margin: 12px 0;
+    }
+
+    a {
+        text-decoration: none;
+        color: #555;
+        background-color: #ffe4f1;
+        padding: 10px 15px;
+        border-radius: 12px;
+        display: block;
+        transition: all 0.3s ease;
+        font-weight: 500;
+    }
+
+    a:hover {
+        background-color: #d8b4f8;
+        color: white;
+        transform: scale(1.05);
+    }
+</style>
+    </head>
+    <body>
+        <ul>My Projects:
+            <li><a href="http://127.0.0.1:5500/javascript/AgePredictor.html">Age predictor</a></li>
+            <li><a href="http://127.0.0.1:5500/javascript/colourchange.html">colour change</a></li>
+            <li><a href="http://127.0.0.1:5500/javascript/counter.html">counter</a></li>
+            <li><a href="http://127.0.0.1:5500/javascript/Simplecalculator.html">Simple calculator</a></li>
+            <li><a href="http://127.0.0.1:5500/javascript/loginPage.html">login Page</a></li>
+        </ul>
+    </body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sreeja Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1f1c2c,#840e51);
+    color:white;
+}
+
+/* HERO SPLIT SCREEN */
+.hero{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    height:80vh;
+}
+
+.hero-left{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:80px;
+}
+
+.hero-left h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero-left p{
+    font-size:20px;
+    opacity:0.8;
+}
+
+.hero-left button{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    background:#ff4e50;
+    color:white;
+    border-radius:25px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-left button:hover{
+    background:#fc913a;
+}
+
+.hero-center{
+    background:url('photo.jpeg') center/cover;
+}
+
+/* ABOUT GLASS CARD */
+.about{
+    padding:100px 10%;
+    display:flex;
+    justify-content:center;
+}
+
+.glass-card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    padding:50px;
+    border-radius:20px;
+    max-width:900px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+}
+
+.glass-card h2{
+    margin-bottom:20px;
+    color:#ffd369;
+}
+
+.glass-card p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* EDUCATION TIMELINE */
+.timeline{
+    margin-top:40px;
+    border-left:3px solid #ffd369;
+    padding-left:20px;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+}
+
+.timeline-item h4{
+    color:#ee32c8;
+}
+
+/* PROJECT GRID */
+.projects{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.projects h2{
+    margin-bottom:50px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:#ffffff10;
+    padding:30px;
+    border-radius:15px;
+    transition:0.4s;
+    border:1px solid transparent;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    border:1px solid #ffd369;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.project-card h3{
+    margin-bottom:15px;
+}
+
+.project-card a{
+    text-decoration:none;
+    color:#ffd369;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#00000070;
+}
+
+@media(max-width:900px){
+    .hero{
+        grid-template-columns:1fr;
+    }
+    .hero-right{
+        height:300px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-left">
+        <h1>Ravilla Naga Sreeja</h1>
+        <p>B.Tech Student </p>
+        <button>View My Work</button>
+    </div>
+    <div class="hero-center"></div>
+</section>
+
+<section class="about">
+    <div class="glass-card">
+        <h2>About Me</h2>
+        <p>
+        I am a passionate student exploring the world of technology and creativity. 
+        I enjoy building logical solutions and designing user-friendly experiences.
+        </p>
+
+        <h2>Education</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>Intermediate - MPC (80%)</h4>
+                <p>Narayana Jr College, Dilshuknagar</p>
+            </div>
+
+            <div class="timeline-item">
+                <h4>SSC - 80%</h4>
+                <p>Naagarjuna High School, Vanasthalipuram</p>
+            </div>
+        </div>
+
+        <h2>Technical Skills</h2>
+        <p>Java, Python, C, C++, HTML, CSS, JavaScript</p>
+        <br>
+    <h2>Contact Me</h2>
+    <p>Mobile no.:+91 9948917453</p>
+    <p>Email: ravillanagasreeja@klh.edu.in</p>
+    <p>GitHub: github.com/ravillanagasreeja</p>
+    <p>LinkedIn: linkedin.com/in/sreeja</p>
+
+    </div>
+</section>
+
+<section class="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+
+        <div class="project-card">
+            <h3>HTML & CSS</h3>
+            <p>web designs.</p>
+            <br>
+            <a href="http://127.0.0.1:5500/portfolio/html.html">Explore more</a>
+        </div>
+
+        <div class="project-card">
+            <h3>JavaScript</h3>
+            <p>creative projects.</p>
+            <br>
+            <a href="http://127.0.0.1:5500/portfolio/javascript.html">Explore more</a>
+        </div>
+        <div class="project-card">
+            <h3>Personal Project</h3>
+            <p>creative projects.</p>
+            <br>
+            <a href="http://127.0.0.1:5500/project/index.html">Explore more</a>
+        </div>
+      
+    </div>
+</section>
+</body>
+</html>
